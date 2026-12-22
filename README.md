@@ -1,31 +1,22 @@
-## About Me
+# Hi, I'm Jessy 👋
 
-### Hi there, I'm Jessy 👋
+I'm a PhD student at [UMR MIA Paris-Saclay](https://mia-ps.inrae.fr/) (AgroParisTech), in the [EkINocs](https://mia-ps.inrae.fr/ekinocs) team. I'm supervised by [Vincent Guigue](https://vguigue.github.io/) and [Sophie Martin](https://mia-ps.inrae.fr/sophie-martin).
 
-I'm a PhD Student based in Paris, France 📍 specializing in **Machine Learning** and **Time Series Analysis**.
+My thesis is about **time series forecasting with deep learning**: how models encode the past, how they use context, and where they break.
 
-## About My Research
+## What I work on
 
-My PhD research explores the intersection of **context-aware time series forecasting** and **Implicit Neural Representations (INRs)**. 
+- 📈 **Forecasting:** predicting what comes next, from the past of the series alone or with extra information.
+- 🌦️ **Context:** using what we know beyond the series, such as calendar, weather or metadata.
+- 🧠 **Implicit neural representations:** my current focus, models that treat a series as a continuous function of time.
 
-I work on designing models capable of leveraging complex exogenous dynamics, metadata, and environmental context to improve predictive accuracy, while investigating INRs to capture continuous-time signals and non-standard temporal resolutions.
+## Paper and code
 
----
+**Is imputed history better than no history at all? Forecasting with implicit neural representations**
+With Vincent Guigue and Sophie Martin. Under review. [Code and results](https://github.com/jessyaz/inr-sparse-epf)
 
-## Research Interests
+## Contact
 
-- 📈 **Contextual Forecasting:** Enhancing predictive models with high-dimensional context and metadata.
-- 🧠 **Implicit Neural Representations (INRs):** Continuous coordinate-based neural networks for time series & signal modeling.
-- ⚡ **Deep Learning for Signals:** Handling irregularly sampled, missing, and continuous temporal data.
+Happy to talk about forecasting, collaborations or my work.
 
-
----
-
-## Contact & Connect
-
-Feel free to reach out for research discussions, collaborations, or questions about my work:
-
-- 📧 **Email:** [jessy.azizi@agroparistech.fr]
-- 💼 **LinkedIn:** [linkedin.com/in/jessyazizi](https://linkedin.com/in/jessyazizi)
-
-
+🌐 [jessyazizi.fr](https://jessyazizi.fr) | 📧 [jessy.azizi@agroparistech.fr](mailto:jessy.azizi@agroparistech.fr) | 💼 [LinkedIn](https://www.linkedin.com/in/jessyazizi/)
